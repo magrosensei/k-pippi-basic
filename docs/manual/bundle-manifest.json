@@ -1,0 +1,30 @@
+{
+  "app_version": "0.22",
+  "sections": 10,
+  "images": [
+    "images/calibration-measure.png",
+    "images/contact-form.png",
+    "images/low-stop-buttons.png",
+    "images/play-screen.png",
+    "images/plus-form.png",
+    "images/settings-bass.png",
+    "images/settings-pitch.png",
+    "images/settings-up-sensitivity.png",
+    "images/whistle-buttons.png"
+  ],
+  "files": {
+    "index.html": "e3ee91a3aa12c332aa5ddcaf4912b2198d36adbb68ca302f787f70d66b4bf7e3",
+    "manual.css": "5565fe17c19239a40be60546660368acbb38c430cbbb0d759ed9387f3df77ab3",
+    "images/calibration-measure.png": "649efd89a4deae37af5d2a4d3673e4da240785a1e81720c6e0173489707ebbd3",
+    "images/contact-form.png": "0860a2b13764c0428447ac0435e75d4af52d426379dfa131744c423dddd04214",
+    "images/low-stop-buttons.png": "972bb316b133bbcb0fddc348fb2013f10dd06b185ec8f7faa7689dce2d705a73",
+    "images/play-screen.png": "34ddf21505efeb9ac26243ea88de54bd9d79c3e3890588746c5c5cbecad57ab2",
+    "images/plus-form.png": "b215afbbc4bf3100c862b15e5e7a1f56f3ea996947165c5bb8abb0a3083dd0b2",
+    "images/settings-bass.png": "da8abbef714f488ea7c60db185da77398556d0dce7cb0e4ec66a9d79de443a6c",
+    "images/settings-pitch.png": "ee2bad606d838aa20fa7c055f8751d3e53550ef9af3fac1962a9a2b5104de9eb",
+    "images/settings-up-sensitivity.png": "c522ee92fa822fb49a9059769ace34f713f86abb1d5dc60b6a54e2ba8d8ac1ab",
+    "images/whistle-buttons.png": "1b3b76cd0994d5fcd80367e24f3fe57ff010e70cb427752550955a7b91b38117"
+  },
+  "same_web_and_android_assets": true,
+  "javascript_files": 0
+}
