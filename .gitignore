@@ -1,6 +1,0 @@
-*.keystore
-*.jks
-.env
-.env.*
-raw/
-diagnostics/

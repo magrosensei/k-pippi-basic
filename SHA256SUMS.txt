@@ -1,1 +1,2 @@
+63af785dd3fffefdbe8556bd025175eee64c41aea1fceb8c0bf93aacd23b91e4  k-pippi-basic-v0.21.apk
 fb6bc3b06b7cca848890655ed605723d93c7100bf699069e67c06cb677256bad  k-pippi-basic-v0.5.apk
